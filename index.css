@@ -1,0 +1,52 @@
+  body{
+            background-image: url(./imgae/background\ image1.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .box{
+            height: 560px;
+            width: 36%;
+            margin-left: 400px;
+            margin-top: 10px;
+            background-color: black;
+        }
+        .head{
+            color: aliceblue;
+            margin-left: 40px;
+            padding-top: 30px;
+        }
+        .head input{
+            height: 35px;
+            width: 60%;
+            background-color: rgb(52, 20, 20);
+        }
+        .nav{
+            margin-top: 35px;
+            margin-left: 6px;
+        }
+        .nav input{
+            background-color: rgb(145, 146, 148);
+            width: 96%;
+            height: 50px;
+        }
+        .main{
+            margin-top: 43px;
+            margin-left: 5px;
+        }
+        button{
+            width: 83px;
+            height: 50px;
+            background-color: rgb(201, 202, 203);
+        }
+        button:hover{
+            background-color: lightblue;
+            color: white;
+        }
+        #plus{
+            height: 120px;
+        }
+        #ac{
+            background-color: rgb(116, 12, 12);
+        }
+       
+       
